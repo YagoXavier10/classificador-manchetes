@@ -1,58 +1,58 @@
 {
-  "trained_at": "2026-11-23T20:50:21+00:00",
-  "n_headlines": 8523,
-  "n_train": 6818,
-  "n_test": 1705,
+  "trained_at": "2026-11-30T21:55:10+00:00",
+  "n_headlines": 10089,
+  "n_train": 8071,
+  "n_test": 2018,
   "vocab_size": 6000,
-  "accuracy": 0.9654,
+  "accuracy": 0.9613,
   "per_topic": {
     "Ciência de Dados": {
-      "f1": 0.951,
-      "n": 62
+      "f1": 0.909,
+      "n": 82
     },
     "Economia": {
-      "f1": 0.985,
-      "n": 234
+      "f1": 0.989,
+      "n": 273
     },
     "Fintechs": {
-      "f1": 0.965,
-      "n": 212
+      "f1": 0.959,
+      "n": 248
     },
     "Futebol": {
-      "f1": 0.975,
-      "n": 234
+      "f1": 0.982,
+      "n": 280
     },
     "Inteligência Artificial": {
-      "f1": 0.962,
-      "n": 222
+      "f1": 0.966,
+      "n": 259
     },
     "Jiu-Jitsu": {
-      "f1": 0.975,
-      "n": 186
+      "f1": 0.974,
+      "n": 217
     },
     "Motores": {
-      "f1": 0.966,
-      "n": 165
+      "f1": 0.968,
+      "n": 186
     },
     "Política": {
-      "f1": 0.957,
-      "n": 237
+      "f1": 0.932,
+      "n": 278
     },
     "Tecnologia": {
       "f1": 0.932,
-      "n": 153
+      "n": 195
     }
   },
   "per_topic_total": {
-    "Ciência de Dados": 311,
-    "Economia": 1170,
-    "Fintechs": 1058,
-    "Futebol": 1172,
-    "Inteligência Artificial": 1108,
-    "Jiu-Jitsu": 932,
-    "Motores": 823,
-    "Política": 1183,
-    "Tecnologia": 766
+    "Ciência de Dados": 410,
+    "Economia": 1366,
+    "Fintechs": 1241,
+    "Futebol": 1398,
+    "Inteligência Artificial": 1295,
+    "Jiu-Jitsu": 1083,
+    "Motores": 933,
+    "Política": 1390,
+    "Tecnologia": 973
   },
   "labels": [
     "Ciência de Dados",
@@ -67,103 +67,103 @@
   ],
   "confusion": [
     [
-      58,
-      0,
-      0,
-      0,
+      70,
       0,
       0,
       1,
-      2,
-      1
-    ],
-    [
-      0,
-      231,
+      4,
       1,
       0,
-      0,
-      0,
-      0,
-      2,
-      0
-    ],
-    [
-      1,
-      2,
-      204,
-      1,
-      2,
-      0,
-      0,
-      1,
-      1
-    ],
-    [
-      0,
-      0,
-      0,
-      232,
-      0,
-      0,
-      0,
-      2,
-      0
-    ],
-    [
-      0,
-      2,
-      1,
-      0,
-      215,
-      0,
-      0,
-      1,
+      3,
       3
     ],
     [
       0,
+      272,
       0,
       0,
-      6,
       0,
-      177,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
       0,
       3,
+      234,
+      3,
+      1,
+      0,
+      0,
+      7,
       0
     ],
     [
       0,
       0,
-      2,
-      2,
+      0,
+      276,
       0,
       0,
-      158,
+      0,
       3,
-      0
+      1
     ],
     [
       1,
       0,
-      2,
       1,
       0,
+      253,
       0,
       0,
-      233,
-      0
+      2,
+      2
     ],
     [
       0,
       0,
+      0,
+      2,
+      0,
+      208,
+      0,
+      7,
+      0
+    ],
+    [
+      1,
+      1,
       1,
       0,
-      8,
       0,
-      3,
-      3,
-      138
+      0,
+      180,
+      2,
+      1
+    ],
+    [
+      0,
+      1,
+      4,
+      0,
+      0,
+      1,
+      1,
+      269,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      7,
+      0,
+      5,
+      5,
+      178
     ]
   ],
   "top_words": {
@@ -171,57 +171,57 @@
       "dados",
       "big",
       "analise",
+      "profissoes",
       "pesquisa",
+      "vagas",
       "cursos",
-      "data",
-      "abertos",
-      "azul"
+      "abertos"
     ],
     "Economia": [
       "pib",
       "inflacao",
       "bolsa",
       "dolar",
-      "selic",
       "ibovespa",
-      "desemprego",
+      "selic",
+      "ipca",
       "copom"
     ],
     "Fintechs": [
       "bitcoin",
       "pix",
       "nubank",
-      "fintech",
       "fintechs",
+      "fintech",
       "criptomoeda",
       "criptomoedas",
-      "banco"
+      "revolut"
     ],
     "Futebol": [
-      "flamengo",
       "libertadores",
-      "palmeiras",
+      "flamengo",
       "corinthians",
+      "palmeiras",
       "brasileirao",
       "selecao",
       "copa",
-      "sub"
+      "futebol"
     ],
     "Inteligência Artificial": [
       "anthropic",
       "ia",
       "openai",
       "chatgpt",
-      "inteligencia",
-      "artificial",
       "gemini",
-      "modelo"
+      "artificial",
+      "inteligencia",
+      "generativa"
     ],
     "Jiu-Jitsu": [
       "luta",
       "ufc",
-      "jiu",
       "mma",
+      "jiu",
       "jitsu",
       "faixa",
       "preta",
@@ -235,27 +235,27 @@
       "car",
       "stock",
       "gp",
-      "carros"
+      "carro"
     ],
     "Política": [
       "stf",
       "eleicoes",
       "governador",
       "ministro",
-      "senado",
       "camara",
+      "senado",
       "congresso",
       "partido"
     ],
     "Tecnologia": [
       "internet",
-      "5g",
       "software",
-      "celular",
+      "5g",
       "apple",
+      "celular",
       "google",
       "samsung",
-      "tecnologia"
+      "smartphone"
     ]
   }
 }
