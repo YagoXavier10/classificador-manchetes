@@ -1,58 +1,58 @@
 {
-  "trained_at": "2026-12-15T06:02:04+00:00",
-  "n_headlines": 12536,
-  "n_train": 10028,
-  "n_test": 2508,
+  "trained_at": "2026-12-21T18:34:31+00:00",
+  "n_headlines": 13976,
+  "n_train": 11180,
+  "n_test": 2796,
   "vocab_size": 6000,
-  "accuracy": 0.9641,
+  "accuracy": 0.9635,
   "per_topic": {
     "Ciência de Dados": {
-      "f1": 0.878,
-      "n": 118
+      "f1": 0.865,
+      "n": 137
     },
     "Economia": {
-      "f1": 0.989,
-      "n": 325
+      "f1": 0.981,
+      "n": 362
     },
     "Fintechs": {
-      "f1": 0.962,
-      "n": 320
+      "f1": 0.966,
+      "n": 347
     },
     "Futebol": {
-      "f1": 0.98,
-      "n": 344
+      "f1": 0.981,
+      "n": 380
     },
     "Inteligência Artificial": {
-      "f1": 0.955,
-      "n": 315
+      "f1": 0.953,
+      "n": 351
     },
     "Jiu-Jitsu": {
-      "f1": 0.976,
-      "n": 278
+      "f1": 0.987,
+      "n": 306
     },
     "Motores": {
-      "f1": 0.978,
-      "n": 251
+      "f1": 0.987,
+      "n": 277
     },
     "Política": {
-      "f1": 0.952,
-      "n": 318
+      "f1": 0.949,
+      "n": 360
     },
     "Tecnologia": {
-      "f1": 0.95,
-      "n": 239
+      "f1": 0.942,
+      "n": 276
     }
   },
   "per_topic_total": {
-    "Ciência de Dados": 592,
-    "Economia": 1624,
-    "Fintechs": 1600,
-    "Futebol": 1720,
-    "Inteligência Artificial": 1573,
-    "Jiu-Jitsu": 1388,
-    "Motores": 1254,
-    "Política": 1591,
-    "Tecnologia": 1194
+    "Ciência de Dados": 684,
+    "Economia": 1809,
+    "Fintechs": 1735,
+    "Futebol": 1899,
+    "Inteligência Artificial": 1756,
+    "Jiu-Jitsu": 1527,
+    "Motores": 1385,
+    "Política": 1799,
+    "Tecnologia": 1382
   },
   "labels": [
     "Ciência de Dados",
@@ -67,79 +67,79 @@
   ],
   "confusion": [
     [
-      97,
-      0,
-      4,
-      1,
-      7,
+      109,
       1,
       1,
-      4,
-      3
-    ],
-    [
-      1,
-      321,
-      1,
-      0,
-      0,
-      0,
-      1,
-      1,
-      0
-    ],
-    [
-      0,
-      1,
-      305,
-      3,
-      3,
+      5,
+      8,
       0,
       0,
       8,
+      5
+    ],
+    [
+      0,
+      355,
+      2,
+      0,
+      0,
+      0,
+      0,
+      5,
       0
     ],
     [
       0,
-      0,
-      0,
-      342,
-      0,
+      2,
+      331,
+      3,
       1,
       0,
+      1,
+      5,
+      4
+    ],
+    [
       0,
+      0,
+      0,
+      378,
+      0,
+      0,
+      0,
+      1,
       1
     ],
     [
       2,
+      1,
+      1,
+      2,
+      335,
       0,
       1,
-      0,
-      305,
-      0,
-      0,
-      1,
+      3,
       6
     ],
     [
-      2,
+      0,
+      0,
+      0,
       1,
       0,
-      2,
+      299,
       0,
-      268,
-      0,
-      5,
+      6,
       0
     ],
     [
       0,
       0,
-      0,
-      2,
       1,
       1,
-      246,
+      1,
+      1,
+      272,
       1,
       0
     ],
@@ -147,43 +147,43 @@
       1,
       1,
       1,
-      2,
-      3,
       0,
-      1,
-      308,
-      1
+      2,
+      0,
+      0,
+      353,
+      2
     ],
     [
-      0,
-      0,
+      3,
       2,
-      2,
+      1,
+      1,
       5,
       0,
-      3,
-      1,
-      226
+      0,
+      2,
+      262
     ]
   ],
   "top_words": {
     "Ciência de Dados": [
       "dados",
       "pesquisa",
-      "ai",
-      "big",
-      "vagas",
-      "profissoes",
       "ia",
-      "cursos"
+      "big",
+      "ai",
+      "profissoes",
+      "abertos",
+      "analise"
     ],
     "Economia": [
       "pib",
       "inflacao",
       "bolsa",
       "dolar",
-      "ibovespa",
       "selic",
+      "ibovespa",
       "ipca",
       "desemprego"
     ],
@@ -205,7 +205,7 @@
       "brasileirao",
       "selecao",
       "copa",
-      "brasil"
+      "sub"
     ],
     "Inteligência Artificial": [
       "anthropic",
@@ -242,18 +242,18 @@
       "eleicoes",
       "governador",
       "ministro",
-      "senado",
-      "camara",
       "congresso",
-      "partido"
+      "senado",
+      "partido",
+      "camara"
     ],
     "Tecnologia": [
       "internet",
       "celular",
       "5g",
       "software",
-      "apple",
       "google",
+      "apple",
       "samsung",
       "smartphone"
     ]
