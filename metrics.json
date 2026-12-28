@@ -1,58 +1,58 @@
 {
-  "trained_at": "2026-12-21T18:34:31+00:00",
-  "n_headlines": 13976,
-  "n_train": 11180,
-  "n_test": 2796,
+  "trained_at": "2026-12-28T19:42:39+00:00",
+  "n_headlines": 15035,
+  "n_train": 12028,
+  "n_test": 3007,
   "vocab_size": 6000,
-  "accuracy": 0.9635,
+  "accuracy": 0.9608,
   "per_topic": {
     "Ciência de Dados": {
-      "f1": 0.865,
-      "n": 137
+      "f1": 0.842,
+      "n": 152
     },
     "Economia": {
-      "f1": 0.981,
-      "n": 362
+      "f1": 0.985,
+      "n": 387
     },
     "Fintechs": {
-      "f1": 0.966,
-      "n": 347
+      "f1": 0.973,
+      "n": 375
     },
     "Futebol": {
-      "f1": 0.981,
-      "n": 380
+      "f1": 0.985,
+      "n": 404
     },
     "Inteligência Artificial": {
-      "f1": 0.953,
-      "n": 351
+      "f1": 0.936,
+      "n": 380
     },
     "Jiu-Jitsu": {
-      "f1": 0.987,
-      "n": 306
+      "f1": 0.983,
+      "n": 328
     },
     "Motores": {
-      "f1": 0.987,
-      "n": 277
+      "f1": 0.98,
+      "n": 300
     },
     "Política": {
-      "f1": 0.949,
-      "n": 360
+      "f1": 0.957,
+      "n": 380
     },
     "Tecnologia": {
-      "f1": 0.942,
-      "n": 276
+      "f1": 0.931,
+      "n": 301
     }
   },
   "per_topic_total": {
-    "Ciência de Dados": 684,
-    "Economia": 1809,
-    "Fintechs": 1735,
-    "Futebol": 1899,
-    "Inteligência Artificial": 1756,
-    "Jiu-Jitsu": 1527,
-    "Motores": 1385,
-    "Política": 1799,
-    "Tecnologia": 1382
+    "Ciência de Dados": 760,
+    "Economia": 1933,
+    "Fintechs": 1874,
+    "Futebol": 2020,
+    "Inteligência Artificial": 1899,
+    "Jiu-Jitsu": 1643,
+    "Motores": 1502,
+    "Política": 1900,
+    "Tecnologia": 1504
   },
   "labels": [
     "Ciência de Dados",
@@ -67,103 +67,103 @@
   ],
   "confusion": [
     [
-      109,
-      1,
-      1,
-      5,
-      8,
-      0,
-      0,
-      8,
-      5
-    ],
-    [
-      0,
-      355,
+      120,
       2,
-      0,
-      0,
-      0,
-      0,
-      5,
-      0
-    ],
-    [
-      0,
       2,
-      331,
-      3,
+      2,
+      12,
       1,
       0,
-      1,
-      5,
+      9,
       4
     ],
     [
       0,
+      384,
       0,
       0,
-      378,
       0,
       0,
       0,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      364,
+      1,
+      2,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      403,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      7,
+      2,
+      3,
+      1,
+      356,
+      0,
+      0,
+      2,
+      9
+    ],
+    [
+      0,
+      1,
+      0,
+      5,
+      0,
+      318,
+      0,
+      4,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      294,
       1,
       1
     ],
     [
-      2,
       1,
       1,
       2,
-      335,
-      0,
-      1,
-      3,
-      6
-    ],
-    [
       0,
       0,
       0,
       1,
-      0,
-      299,
-      0,
-      6,
-      0
-    ],
-    [
-      0,
-      0,
-      1,
-      1,
-      1,
-      1,
-      272,
-      1,
+      375,
       0
     ],
     [
       1,
       1,
       1,
-      0,
-      2,
-      0,
-      0,
-      353,
-      2
-    ],
-    [
-      3,
-      2,
       1,
-      1,
+      11,
+      0,
       5,
-      0,
-      0,
-      2,
-      262
+      6,
+      275
     ]
   ],
   "top_words": {
@@ -173,17 +173,17 @@
       "ia",
       "big",
       "ai",
-      "profissoes",
-      "abertos",
-      "analise"
+      "cursos",
+      "tecnologia",
+      "vagas"
     ],
     "Economia": [
       "pib",
       "inflacao",
       "bolsa",
       "dolar",
-      "selic",
       "ibovespa",
+      "selic",
       "ipca",
       "desemprego"
     ],
@@ -195,17 +195,17 @@
       "fintechs",
       "criptomoeda",
       "criptomoedas",
-      "revolut"
+      "banco"
     ],
     "Futebol": [
       "libertadores",
-      "palmeiras",
       "corinthians",
+      "palmeiras",
       "flamengo",
       "brasileirao",
-      "selecao",
       "copa",
-      "sub"
+      "selecao",
+      "brasil"
     ],
     "Inteligência Artificial": [
       "anthropic",
@@ -242,10 +242,10 @@
       "eleicoes",
       "governador",
       "ministro",
-      "congresso",
       "senado",
-      "partido",
-      "camara"
+      "congresso",
+      "camara",
+      "partido"
     ],
     "Tecnologia": [
       "internet",
